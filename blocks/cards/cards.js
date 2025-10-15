@@ -18,13 +18,7 @@ export default function decorate(block) {
   block.innerHTML = `
     <h1>Airport Picker VoiceOver Test</h1>
     
-    <!-- BAD: Will cause duplicates on iOS 14-16 -->
-    <div role="listbox" aria-label="Bad Example">
-      <ul role="listbox">
-        <li role="option">Sydney</li>
-        <li role="option">Melbourne</li>
-      </ul>
-    </div>
+
     
     <!-- GOOD: Single announcement -->
     <div role="listbox" aria-label="Good Example">
@@ -33,9 +27,7 @@ export default function decorate(block) {
         <li role="option">Melbourne</li>
       </ul>
     </div>
-    
-    <!-- BAD: Repeating announcements -->
-    <div aria-live="polite">Results: 5</div>
+
     
     <!-- GOOD: Won't repeat -->
     <div role="status">Results: 5</div>
