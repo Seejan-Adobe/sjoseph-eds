@@ -15,7 +15,10 @@ export default function decorate(block) {
     ul.querySelectorAll('picture > img').forEach((img) => img.closest('picture').replaceWith(createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }])));
     block.replaceChildren(ul); */
 
-  block.innerHTML = `
+  block.innerHTML = `<div class="promo-banner with-image">
+  <div class="promo-left background qantas-brand-red" data-testid="promobanner-left-section">
+    
+    <div class="promo-body-section">
     <div class="combobox-container">
       <label class="combobox-label body-02" for="combobox-ajvhc6fd7" data-testid="combobox-label">
         Departing from
@@ -368,6 +371,8 @@ export default function decorate(block) {
           </div>
         </div>
       </div>
+    </div>
+    </div>
     </div>
   `;
 }
